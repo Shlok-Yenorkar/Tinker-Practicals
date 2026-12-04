@@ -1,0 +1,60 @@
+<!DOCTYPE>
+<HTML>
+<HEAD>
+   <TITLE>Portfolio</TITLE>
+</HEAD>
+<BODY>
+
+<tagname><font size=6cm><b>Shlok Portfolio</b></tagname>
+
+<ul type="Square">
+<dl><font size=5cm>
+<b>HELLO! Myself </b> 
+
+ <li><dt>NAME:Shlok P. Yenorkar</dt></li>
+ <li><dt>PRN:26070521117</dt></li>
+ <li><dt>SECTION:B</dt></li>
+ <li><dt>YEAR:1st Year</dt></li>
+ <li><dt><mark>INTREST:I Like Coding And Developing</mark></dt></li>
+</dl>
+</ul>
+<hr style="border: none; height: 2px; background-color: black;">
+
+<caption><h2>Introduction</h2></caption>
+<ul type="disc"><font size=4.5cm>
+<li>Hello! I’m a First-Year B.Tech Computer Science student at Symbiosis Institute of Technology, Nagpur.</li>
+<li>Right now, I’m turning core fundamentals into working logic, untangling algorithms, and exploring how software shapes the real world.</li>
+<li>I build with curiosity first—currently diving deep into clean code, practical problem-solving.</li>
+<li>I’m a B.Tech CSE Learner at SIT Nagpur, sitting at the intersection of curiosity, logic, and design.</li>
+<li>As a first-year Computer Science student, I’m building my foundation in software development, exploring full-stack concepts, and taking on challenges.</li>
+</ul>
+
+<hr style="border: none; height: 2px; background-color: black;">
+
+<table border= 4>
+ <caption><font size= 4.5cm><b>Student Information</b></caption>
+<thead>
+ <tr>
+ <th><font size= 4cm>Name</th>
+ <th><font size= 4cm>PRN</th>
+ <th><font size= 4cm>Section</th>
+ <th><font size= 4cm>Year</th>
+ </tr>
+</thead>
+
+<tbody>
+<tr>
+ <td><font size= 4cm>Shlok P. Yenorkar</td>
+ <td><font size= 4cm>26070521117</td>
+ <td><font size= 4cm>B</td>
+ <td><font size= 4cm>1st</td>
+</tr>
+
+</tbody>
+
+
+
+
+
+</BODY>
+</HTML>
